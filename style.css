@@ -633,3 +633,167 @@ p,
     --accent: #1677D2;
     --accent-2: #35B6E8;
 }
+
+
+/* =================================================
+   WORKING DARK MODE
+   ================================================= */
+
+/* Dark theme color variables */
+:root[data-theme="dark"] {
+    --bg: #0B1220;
+    --surface: #111D30;
+    --surface-2: #192B43;
+    --text: #E6F1FF;
+    --muted: #A5B9D0;
+    --line: #263D58;
+    --accent: #58A6F6;
+    --accent-2: #54D4DF;
+    --shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+}
+
+/* Main backgrounds */
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] html {
+    background: var(--bg);
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .section,
+:root[data-theme="dark"] .hero,
+:root[data-theme="dark"] .footer {
+    background: var(--bg);
+}
+
+:root[data-theme="dark"] .section-muted,
+:root[data-theme="dark"] .contact-section {
+    background: var(--surface);
+}
+
+/* Navigation */
+:root[data-theme="dark"] .site-header {
+    background: rgba(11, 18, 32, 0.94);
+    border-bottom: 1px solid var(--line);
+}
+
+:root[data-theme="dark"] .site-header .brand,
+:root[data-theme="dark"] .site-header .nav-links > a,
+:root[data-theme="dark"] .site-header .nav-links .nav-cta {
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .theme-toggle,
+:root[data-theme="dark"] .menu-toggle {
+    background: var(--surface-2);
+    color: var(--text);
+    border-color: var(--line);
+}
+
+/* Headings */
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] h2,
+:root[data-theme="dark"] h3,
+:root[data-theme="dark"] h4,
+:root[data-theme="dark"] .hero h1,
+:root[data-theme="dark"] .section-heading h2,
+:root[data-theme="dark"] .timeline h3,
+:root[data-theme="dark"] .skill-card h3,
+:root[data-theme="dark"] .project-info h3 {
+    color: var(--text);
+}
+
+/* Paragraphs and supporting text */
+:root[data-theme="dark"] p,
+:root[data-theme="dark"] .hero-description,
+:root[data-theme="dark"] .hero-role,
+:root[data-theme="dark"] .section-intro,
+:root[data-theme="dark"] .about-copy p,
+:root[data-theme="dark"] .about-copy .lead,
+:root[data-theme="dark"] .skill-card p,
+:root[data-theme="dark"] .project-info p,
+:root[data-theme="dark"] .timeline-description,
+:root[data-theme="dark"] .location,
+:root[data-theme="dark"] .footer small,
+:root[data-theme="dark"] .footer p {
+    color: var(--muted);
+}
+
+/* Cards */
+:root[data-theme="dark"] .timeline-content,
+:root[data-theme="dark"] .project-card,
+:root[data-theme="dark"] .floating-card,
+:root[data-theme="dark"] .contact-panel,
+:root[data-theme="dark"] .skill-card {
+    background: var(--surface);
+    border-color: var(--line);
+    box-shadow: var(--shadow);
+}
+
+/* Small labels and tags */
+:root[data-theme="dark"] .tags span,
+:root[data-theme="dark"] .float-icon,
+:root[data-theme="dark"] .code-icon,
+:root[data-theme="dark"] .contact-icon {
+    background: var(--surface-2);
+    color: var(--accent-2);
+}
+
+:root[data-theme="dark"] .project-type,
+:root[data-theme="dark"] .eyebrow,
+:root[data-theme="dark"] .timeline-meta,
+:root[data-theme="dark"] .skill-symbol,
+:root[data-theme="dark"] .text-link,
+:root[data-theme="dark"] .project-bottom a {
+    color: var(--accent-2);
+}
+
+/* Buttons */
+:root[data-theme="dark"] .button-primary {
+    background: linear-gradient(110deg, #267AC5, #24AEBE);
+    color: #FFFFFF;
+    border-color: transparent;
+}
+
+:root[data-theme="dark"] .button-ghost {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--line);
+}
+
+/* Project filters */
+:root[data-theme="dark"] .filter-btn {
+    background: var(--surface);
+    color: var(--muted);
+    border-color: var(--line);
+}
+
+:root[data-theme="dark"] .filter-btn.active,
+:root[data-theme="dark"] .filter-btn:hover {
+    background: var(--surface-2);
+    color: var(--accent-2);
+    border-color: var(--accent);
+}
+
+/* Mobile navigation */
+@media(max-width:650px) {
+    :root[data-theme="dark"] .nav-links {
+        background: var(--surface);
+        border-color: var(--line);
+    }
+}
+
+/* Smooth transition */
+body,
+.site-header,
+.skill-card,
+.project-card,
+.timeline-content,
+.contact-panel,
+.floating-card,
+.button,
+.theme-toggle {
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+}
+
