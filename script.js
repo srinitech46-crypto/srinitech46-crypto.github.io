@@ -16,22 +16,38 @@ $$('#navLinks a').forEach(link => link.addEventListener('click', () => {
 
 // Light/dark theme. The preference is stored in this browser.
 
+// Mobile navigation
+// (Keep your existing navigation code here)
+
+
 // Light/Dark Theme Toggle
 const themeToggle = $('#themeToggle');
 
-// Load saved theme
-const savedTheme = localStorage.getItem('srini-theme') || 'dark';
+const savedTheme = localStorage.getItem('srini-theme') || 'light';
 
-// Apply theme
 document.documentElement.setAttribute('data-theme', savedTheme);
 
-// Update button icon
 function updateThemeIcon(theme) {
-  themeToggle.textContent = theme === 'light' ? '☀' : '☾';
-  themeToggle.setAttribute(
-    'aria-label',
-    theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode'
-  );
+    themeToggle.textContent = theme === 'dark' ? '☀' : '☾';
+}
+
+updateThemeIcon(savedTheme);
+
+themeToggle.addEventListener('click', () => {
+    const currentTheme = document.documentElement.getAttribute('data-theme');
+
+    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+
+    document.documentElement.setAttribute('data-theme', newTheme);
+
+    localStorage.setItem('srini-theme', newTheme);
+
+    updateThemeIcon(newTheme);
+});
+
+
+// Typing effect for the hero role
+// (Keep your existing typing code here)
 }
 
 updateThemeIcon(savedTheme);
