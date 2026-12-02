@@ -798,48 +798,104 @@ body,
 }
 
 /* =========================================================
-   BLUE + BOLD TEXT OVERRIDE (LIGHT MODE)
-   Paste at the very bottom of style.css
+   DARK NAVY BLUE PRIMARY TEXT + SHADED BLUE SMALLER TEXT
+   (Light Mode — keeps Dark Mode untouched)
    ========================================================= */
 
 :root:not([data-theme="dark"]),
-:root:not([data-theme="dark"]) body,
-:root:not([data-theme="dark"]) html {
-  color: #1677C8;
-  font-weight: 700;
+:root:not([data-theme="dark"])[data-theme="light"] {
+    --text: #0B2545;
+    --muted: #2B5885;
+    --accent: #1363DF;
+    --accent-2: #1D8CE0;
 }
 
+/* Main headings, hero name, role, lead copy & card titles -> Dark Navy Blue */
+:root:not([data-theme="dark"]) body,
 :root:not([data-theme="dark"]) h1,
 :root:not([data-theme="dark"]) h2,
 :root:not([data-theme="dark"]) h3,
 :root:not([data-theme="dark"]) h4,
+:root:not([data-theme="dark"]) .hero h1,
+:root:not([data-theme="dark"]) .section-heading h2,
+:root:not([data-theme="dark"]) .timeline h3,
+:root:not([data-theme="dark"]) .skill-card h3,
+:root:not([data-theme="dark"]) .project-info h3,
+:root:not([data-theme="dark"]) .about-copy .lead,
+:root:not([data-theme="dark"]) .institution,
+:root:not([data-theme="dark"]) .contact-item b {
+    color: #0B2545;
+    font-weight: 700;
+}
+
+:root:not([data-theme="dark"]) .hero h1,
+:root:not([data-theme="dark"]) .section-heading h2 {
+    font-weight: 800;
+}
+
+/* Subtitle / Role -> Rich Royal Navy */
+:root:not([data-theme="dark"]) .hero-role {
+    color: #133B6D;
+    font-weight: 700;
+}
+
+/* Body & paragraph descriptions -> Medium-Dark Slate Blue */
 :root:not([data-theme="dark"]) p,
-:root:not([data-theme="dark"]) a,
-:root:not([data-theme="dark"]) span,
-:root:not([data-theme="dark"]) small,
-:root:not([data-theme="dark"]) b,
-:root:not([data-theme="dark"]) .hero-role,
 :root:not([data-theme="dark"]) .hero-description,
 :root:not([data-theme="dark"]) .section-intro,
 :root:not([data-theme="dark"]) .about-copy p,
-:root:not([data-theme="dark"]) .about-copy .lead,
 :root:not([data-theme="dark"]) .skill-card p,
 :root:not([data-theme="dark"]) .project-info p,
 :root:not([data-theme="dark"]) .timeline-description,
-:root:not([data-theme="dark"]) .location,
-:root:not([data-theme="dark"]) .nav-links > a,
+:root:not([data-theme="dark"]) .location {
+    color: #234E7A;
+    font-weight: 600;
+}
+
+/* Smaller labels, kickers, metadata, tags, social links & footer -> Suitable Shades of Blue */
+:root:not([data-theme="dark"]) .hero-kicker,
+:root:not([data-theme="dark"]) .eyebrow,
+:root:not([data-theme="dark"]) .project-type,
+:root:not([data-theme="dark"]) .timeline-meta,
+:root:not([data-theme="dark"]) .contact-item small,
+:root:not([data-theme="dark"]) .skill-number,
+:root:not([data-theme="dark"]) .pill,
+:root:not([data-theme="dark"]) .tags span,
 :root:not([data-theme="dark"]) .social-row,
 :root:not([data-theme="dark"]) .social-row a,
+:root:not([data-theme="dark"]) .project-bottom,
+:root:not([data-theme="dark"]) .project-bottom a,
+:root:not([data-theme="dark"]) .text-link,
+:root:not([data-theme="dark"]) .muted-note,
+:root:not([data-theme="dark"]) .small-disclaimer,
+:root:not([data-theme="dark"]) .scroll-cue,
 :root:not([data-theme="dark"]) .footer p,
 :root:not([data-theme="dark"]) .footer small,
 :root:not([data-theme="dark"]) .back-top {
-  color: #1677C8;
-  font-weight: 700;
+    color: #2B6CB0;
+    font-weight: 600;
 }
 
-/* Keep white text inside the blue primary button and keep dark mode intact */
+/* Header navigation links */
+:root:not([data-theme="dark"]) .site-header .brand,
+:root:not([data-theme="dark"]) .site-header .nav-links > a,
+:root:not([data-theme="dark"]) .site-header .nav-links .nav-cta {
+    color: #0B2545;
+    font-weight: 700;
+}
+
+:root:not([data-theme="dark"]) .site-header .nav-links > a:hover {
+    color: #FFFFFF;
+}
+
+/* Buttons */
 :root:not([data-theme="dark"]) .button-primary,
 :root:not([data-theme="dark"]) .button-primary:hover {
-  color: #FFFFFF;
-  font-weight: 700;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+:root:not([data-theme="dark"]) .button-ghost {
+    color: #0B2545;
+    font-weight: 700;
 }
