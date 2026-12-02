@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+
 /* Srinivasan E. — Portfolio
    Edit colors in :root to personalize the theme. */
 :root{--bg:#F4F9FF;--surface:#FFFFFF;--surface-2:#EAF4FF;--text:#172B4D;--muted:#64748B;--line:#DCE8F5;--accent:#6AAEF5;--accent-2:#78DDE0;--shadow:0 18px 45px rgba(64,125,190,.12);--font:'DM Sans',sans-serif;--display:'Space Grotesk',sans-serif}
@@ -35,112 +37,137 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
 
-
-/* ===== PROFESSIONAL BLUE TYPOGRAPHY ===== */
-
-/* Main headings */
-h1, h2, h3 {
-    color: #172B4D;
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
+/* ===== Refined typography: White + Sky Blue + Light Cyan ===== */
+:root {
+    --text: #183153;
+    --muted: #536982;
+    --accent: #398FE5;
+    --accent-2: #35BFC8;
+    --font: 'Inter', sans-serif;
+    --display: 'Manrope', sans-serif;
 }
 
-/* Main hero name */
+/* Keep headings crisp and confident */
+body {
+    font-family: var(--font);
+    color: var(--text);
+    letter-spacing: 0;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, .brand, .hero-role,
+.section-heading h2, .timeline h3, .skill-card h3,
+.project-info h3 {
+    font-family: var(--display);
+    color: var(--text);
+}
+
 .hero h1 {
-    color: #172B4D;
-    letter-spacing: -3px;
+    color: #183153;
+    font-size: clamp(54px, 6.5vw, 82px);
+    font-weight: 800;
+    letter-spacing: -3.5px;
     line-height: 1.08;
-    font-weight: 700;
 }
 
-/* Gradient highlighted text */
-.gradient-text,
-.accent {
-    background: linear-gradient(
-        100deg,
-        #529DF0,
-        #62D5D5
-    );
+.gradient-text {
+    background: linear-gradient(100deg, #398FE5 5%, #35BFC8 95%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
-/* Professional role */
 .hero-role {
-    color: #42658F;
+    color: #456887;
     font-weight: 600;
-    letter-spacing: 0.2px;
+    letter-spacing: -0.35px;
 }
 
-/* Paragraph text */
-p,
 .hero-description,
-.section-intro {
-    color: #64748B;
-    line-height: 1.9;
-}
-
-/* Section headings */
-.section-heading h2 {
-    color: #172B4D;
-    letter-spacing: -1.5px;
-}
-
-/* Navigation */
-.nav-links > a {
-    color: #526783;
-    font-weight: 500;
-    transition: 0.3s ease;
-}
-
-.nav-links > a:hover {
-    color: #529DF0;
-}
-
-/* Small labels */
-.eyebrow,
-.project-type {
-    color: #36BFC8;
-    font-weight: 700;
-    letter-spacing: 1.8px;
-}
-
-/* Card headings */
-.skill-card h3,
-.project-info h3,
-.timeline h3 {
-    color: #1B355B;
-    font-weight: 650;
-}
-
-/* Card descriptions */
+.section-intro,
+.about-copy p,
 .skill-card p,
 .project-info p,
 .timeline-description {
-    color: #64748B;
+    color: #536982;
+    font-weight: 400;
+    letter-spacing: 0.05px;
 }
 
-/* Links */
+.hero-description {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.section-heading h2 {
+    font-weight: 800;
+    letter-spacing: -1.8px;
+}
+
+.about-copy .lead {
+    color: #294766;
+    font-family: var(--display);
+    font-weight: 600;
+}
+
+.nav-links > a,
+.social-row,
+.footer p,
+.footer small,
+.back-top {
+    color: #536982;
+}
+
+.nav-links > a:hover,
+.social-row a:hover,
 .text-link,
-.social-row a {
-    color: #438FDF;
+.project-bottom a,
+.contact-arrow {
+    color: #287FCB;
 }
 
-.text-link:hover,
-.social-row a:hover {
-    color: #35BEC8;
+.eyebrow,
+.project-type,
+.timeline-meta {
+    color: #168F9B;
 }
 
-/* Button text */
-.button-primary {
-    color: #102B49;
+.role-divider,
+.cursor,
+.social-separator {
+    color: #269EAD;
+}
+
+.skill-card h3,
+.project-info h3,
+.timeline h3,
+.contact-item b {
+    color: #203B5B;
     font-weight: 700;
 }
 
-/* Text selection */
-::selection {
-    background: #B9E5FF;
-    color: #172B4D;
+.tags span {
+    color: #247D91;
+    font-weight: 600;
 }
 
+.pill,
+.skill-number,
+.contact-item small {
+    color: #5D7188;
+}
+
+.button-primary {
+    color: #12304D;
+    font-weight: 700;
+}
+
+.button-ghost {
+    color: #244363;
+}
+
+::selection {
+    background: #C9E9FF;
+    color: #183153;
+}
