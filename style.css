@@ -797,3 +797,49 @@ body,
                 border-color 0.3s ease;
 }
 
+/* =========================================================
+   BLUE + BOLD TEXT OVERRIDE (LIGHT MODE)
+   Paste at the very bottom of style.css
+   ========================================================= */
+
+:root:not([data-theme="dark"]),
+:root:not([data-theme="dark"]) body,
+:root:not([data-theme="dark"]) html {
+  color: #1677C8;
+  font-weight: 700;
+}
+
+:root:not([data-theme="dark"]) h1,
+:root:not([data-theme="dark"]) h2,
+:root:not([data-theme="dark"]) h3,
+:root:not([data-theme="dark"]) h4,
+:root:not([data-theme="dark"]) p,
+:root:not([data-theme="dark"]) a,
+:root:not([data-theme="dark"]) span,
+:root:not([data-theme="dark"]) small,
+:root:not([data-theme="dark"]) b,
+:root:not([data-theme="dark"]) .hero-role,
+:root:not([data-theme="dark"]) .hero-description,
+:root:not([data-theme="dark"]) .section-intro,
+:root:not([data-theme="dark"]) .about-copy p,
+:root:not([data-theme="dark"]) .about-copy .lead,
+:root:not([data-theme="dark"]) .skill-card p,
+:root:not([data-theme="dark"]) .project-info p,
+:root:not([data-theme="dark"]) .timeline-description,
+:root:not([data-theme="dark"]) .location,
+:root:not([data-theme="dark"]) .nav-links > a,
+:root:not([data-theme="dark"]) .social-row,
+:root:not([data-theme="dark"]) .social-row a,
+:root:not([data-theme="dark"]) .footer p,
+:root:not([data-theme="dark"]) .footer small,
+:root:not([data-theme="dark"]) .back-top {
+  color: #1677C8;
+  font-weight: 700;
+}
+
+/* Keep white text inside the blue primary button and keep dark mode intact */
+:root:not([data-theme="dark"]) .button-primary,
+:root:not([data-theme="dark"]) .button-primary:hover {
+  color: #FFFFFF;
+  font-weight: 700;
+}
