@@ -33,3 +33,114 @@
 @media(max-width:850px){.nav-links{gap:17px}.hero{grid-template-columns:1fr .8fr}.hero h1{font-size:64px}.two-column,.contact-layout{gap:45px}.project-grid{grid-template-columns:repeat(2,1fr)}.project-card:last-child{grid-column:span 2}.skill-grid{gap:12px}.skill-card{padding:21px}}
 @media(max-width:650px){.container{width:min(100% - 36px,520px)}.section{padding:78px 0}.nav{height:68px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 24px;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links>a{padding:12px 0}.nav-links .nav-cta{margin-top:8px;text-align:center}.theme-toggle{margin-top:14px}.hero{display:flex;flex-direction:column;align-items:flex-start;padding-top:68px;padding-bottom:100px;min-height:0}.hero-copy{z-index:3}.hero-kicker{margin-top:28px}.hero h1{font-size:clamp(52px,15vw,76px);letter-spacing:-3px}.hero-description{font-size:14px}.hero-visual{align-self:center;width:100%;height:410px;margin-top:25px}.photo-frame{width:260px;height:260px;aspect-ratio:1 / 1}.orbit-one{width:340px}.orbit-two{width:390px}.card-top{right:0;top:48px}.card-bottom{left:0;bottom:45px}.scroll-cue{bottom:28px}.two-column,.contact-layout{grid-template-columns:1fr;gap:15px}.about-copy{padding-top:0}.section-heading h2{font-size:39px}.skill-grid,.project-grid{grid-template-columns:1fr}.project-card:last-child{grid-column:auto}.skill-card p,.project-info p{min-height:0}.timeline-content{padding:20px}.timeline h3{font-size:18px}.footer-inner{gap:13px}.footer p{width:100%;order:3}.footer small{width:100%;order:4}.contact-panel{padding:10px 17px}.contact-item b{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+
+/* ===== PROFESSIONAL BLUE TYPOGRAPHY ===== */
+
+/* Main headings */
+h1, h2, h3 {
+    color: #172B4D;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+}
+
+/* Main hero name */
+.hero h1 {
+    color: #172B4D;
+    letter-spacing: -3px;
+    line-height: 1.08;
+    font-weight: 700;
+}
+
+/* Gradient highlighted text */
+.gradient-text,
+.accent {
+    background: linear-gradient(
+        100deg,
+        #529DF0,
+        #62D5D5
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Professional role */
+.hero-role {
+    color: #42658F;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+/* Paragraph text */
+p,
+.hero-description,
+.section-intro {
+    color: #64748B;
+    line-height: 1.9;
+}
+
+/* Section headings */
+.section-heading h2 {
+    color: #172B4D;
+    letter-spacing: -1.5px;
+}
+
+/* Navigation */
+.nav-links > a {
+    color: #526783;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.nav-links > a:hover {
+    color: #529DF0;
+}
+
+/* Small labels */
+.eyebrow,
+.project-type {
+    color: #36BFC8;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+/* Card headings */
+.skill-card h3,
+.project-info h3,
+.timeline h3 {
+    color: #1B355B;
+    font-weight: 650;
+}
+
+/* Card descriptions */
+.skill-card p,
+.project-info p,
+.timeline-description {
+    color: #64748B;
+}
+
+/* Links */
+.text-link,
+.social-row a {
+    color: #438FDF;
+}
+
+.text-link:hover,
+.social-row a:hover {
+    color: #35BEC8;
+}
+
+/* Button text */
+.button-primary {
+    color: #102B49;
+    font-weight: 700;
+}
+
+/* Text selection */
+::selection {
+    background: #B9E5FF;
+    color: #172B4D;
+}
+
