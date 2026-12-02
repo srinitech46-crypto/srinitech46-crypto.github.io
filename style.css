@@ -417,3 +417,98 @@ a:hover,
     --accent: #329DE6;
     --accent-2: #62D5E3;
 }
+
+
+/* ===== Navy typography refinement =====
+   Sky-blue header and pure-white backgrounds remain unchanged.
+   Main text uses navy; supporting text uses softer blue shades.
+*/
+:root {
+    --text: #102A4C;
+    --muted: #526F91;
+    --accent: #318FD6;
+    --accent-2: #55C9D8;
+}
+
+/* Main name and all primary headings */
+.hero h1,
+h1, h2, h3, h4,
+.section-heading h2,
+.timeline h3,
+.skill-card h3,
+.project-info h3 {
+    color: #102A4C;
+}
+
+/* Keep the name itself navy; retain blue only on intentional accent letters */
+.hero h1 {
+    color: #102A4C;
+}
+
+/* Supporting role and paragraph text */
+.hero-role {
+    color: #244D78;
+}
+
+p,
+.hero-description,
+.section-intro,
+.about-copy p,
+.skill-card p,
+.project-info p,
+.timeline-description,
+.location,
+.footer p,
+.footer small,
+.back-top {
+    color: #526F91;
+}
+
+/* Navigation and small labels */
+.site-header .brand,
+.site-header .nav-links > a,
+.site-header .nav-links .nav-cta {
+    color: #12385F;
+}
+
+.nav-links > a,
+.social-row,
+.contact-item small,
+.pill,
+.skill-number {
+    color: #456B91;
+}
+
+/* Links and micro-accents stay sky blue for visual hierarchy */
+.text-link,
+.social-row a,
+.project-bottom a,
+.contact-arrow {
+    color: #267FC2;
+}
+
+.eyebrow,
+.project-type,
+.timeline-meta {
+    color: #238BAA;
+}
+
+/* Ensure body text and buttons remain readable */
+body {
+    color: #102A4C;
+}
+
+.button-primary {
+    color: #12385F;
+}
+
+.button-ghost {
+    color: #173F68;
+}
+
+.tags span,
+.float-icon,
+.code-icon,
+.contact-icon {
+    color: #245F91;
+}
